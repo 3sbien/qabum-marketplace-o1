@@ -1,3 +1,17 @@
+# Second Round | Retail order management
+
+A secondhand clothing storefront for Ecuador built with React, Vite and Supabase. The interface and operating instructions are in Spanish.
+
+## From checkout to payment review
+
+A bank transfer creates a gap between placing an order and confirming payment. The checkout assigns a reference and leaves the order pending. Customers can upload proof of payment and check progress under **Mis pedidos**. Staff can review orders in the administration panel.
+
+The workflow below documents the intended behavior. For a walkthrough with test data, follow the same order reference through checkout, proof submission and staff review.
+
+[Portfolio](https://github.com/3sbien) · [Flujo principal](#5-flujo-principal)
+
+---
+
 # Second Round – Tienda de segunda mano en Ecuador
 
 Proyecto completo de ecommerce construido con React 18, Vite y Supabase para la tienda de segunda mano **Second Round**.
